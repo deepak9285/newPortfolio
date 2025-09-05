@@ -2,14 +2,15 @@
 
 const portfolioData = {
   aboutMe: {
-    name: "Deepak Kumar Sah",
-    role: "Front-End Developer | React | React Native | Next.js",
+    name: "Deepak Kumar Shah",
+    role: "Full Stack Developer | Java | SpringBoot | React | React Native | Next.js",
     bio: "I build scalable web and mobile apps, reusable UI components, and AI-powered solutions. Open to collaborations, freelance work, and full-time opportunities.",
-    profileImage: "/images/profile-placeholder.jpg", // replace later
+    profileImage: "/images/profile-placeholder.jpg",
   },
 
   skills: [
     "Java",
+    "Python",
     "JavaScript",
     "SQL",
     "React",
@@ -22,47 +23,65 @@ const portfolioData = {
     "MongoDB",
     "AWS",
     "Vercel",
+    "Docker",
+    "Ai agents",
+    "LLM",
+    "Springboot",
     "AI/ML (basic integration)",
   ],
 
   services: [
     {
       title: "Web Development",
-      description: "Responsive, scalable, and SEO-friendly websites using React, Next.js, and Tailwind.",
+      description:
+        "Responsive, scalable, and SEO-friendly websites using React, Next.js, and Tailwind.",
       icon: "💻",
     },
     {
       title: "Mobile App Development",
-      description: "Cross-platform apps with React Native and custom components.",
+      description:
+        "Cross-platform apps with React Native and custom components.",
       icon: "📱",
     },
     {
       title: "Custom UI Components",
-      description: "Reusable, animated, and optimized components for React Native & web.",
+      description:
+        "Reusable, animated, and optimized components for React Native & web.",
       icon: "🎨",
     },
     {
       title: "E-commerce Development",
-      description: "Secure and modern online stores with smooth checkout and integrations.",
+      description:
+        "Secure and modern online stores with smooth checkout and integrations.",
       icon: "🛒",
     },
     {
       title: "AI & API Integration",
-      description: "Integrating AI APIs like Gemini and building smart, data-driven apps.",
+      description:
+        "Integrating AI APIs like Gemini and building smart, data-driven apps.",
       icon: "🤖",
     },
     {
       title: "Portfolio & Business Websites",
-      description: "Fast, professional websites to showcase personal or business profiles.",
+      description:
+        "Fast, professional websites to showcase personal or business profiles.",
       icon: "🌐",
     },
   ],
 
   experience: [
     {
-      role: "Frontend Developer Intern",
+      role: "Java Developer",
+      company: "PTC software",
+      duration: "July 2025 - Present",
+      description:
+        "Working in Install dev team and gaining hands on experience in multithreading and building scalable softwares.",
+      companyLogo: "",
+    },
+    {
+      role: "Full Stack Developer",
       company: "Matrix Innovation",
-      duration: "July 2024 – Present",
+      duration: "July 2024 – July 2025",
       description:
         "Worked on maintaining web applications, optimizing performance, and collaborating with the team for feature development.",
       companyLogo: "/images/company-placeholder.jpg",
@@ -88,9 +107,19 @@ const portfolioData = {
       image: "/images/project-placeholder.jpg",
     },
     {
-      title: "Drug Inventory & Supply Chain System (SIH)",
-      description: "ML-driven reorder notifications and dashboard monitoring for efficient supply chain.",
-      techStack: ["React", "Node.js", "ML"],
+      title: "Stocks app",
+      description:
+        "A simple stock app for watch real time stocks with real time graph and have features of saving the stocks",
+      techStack: ["React Native", "Zustand", "Node.js"],
+      github: "https://github.com/deepak9285/Growww_Stock",
+      demo: "https://drive.google.com/drive/folders/1EtbD9d-ZvIY0RlQFq1D-5hDTmKZ97Ic5?usp=sharing ",
+      image: "/images/project-placeholder.jpg",
+    },
+    {
+      title: "IRL Social",
+      description:
+        "A social media app .In meet",
+      techStack: ["React-Native", "Node.js","Express-js"],
       github: "#",
       demo: "#",
       image: "/images/project-placeholder.jpg",
@@ -119,23 +148,15 @@ const portfolioData = {
       demo: "#",
       image: "/images/project-placeholder.jpg",
     },
-    {
-      title: "Password Generator",
-      description: "React Native app for secure password generation.",
-      techStack: ["React Native"],
-      github: "#",
-      demo: "#",
-      image: "/images/project-placeholder.jpg",
-    },
   ],
 
   contact: {
-    email: "youremail@example.com",
-    phone: "+91-XXXXXXXXXX",
-    github: "https://github.com/yourusername",
-    linkedin: "https://linkedin.com/in/yourusername",
-    twitter: "https://twitter.com/yourusername",
+    email: "deepakshahcoding@gmail.com",
+    phone: "+91-9285167871",
+    github: "https://github.com/deepak9285",
+    linkedin: "https://linkedin.com/in/deepak-kumar-shah-2669ab188",
+    twitter: "https://x.com/DeepakS86116560",
   },
-}
+};
 
-export default portfolioData
+export default portfolioData;

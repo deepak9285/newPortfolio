@@ -24,7 +24,7 @@ export function Navbar() {
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0">
             <h1 className="text-xl font-bold text-textPrimary dark:text-textPrimary light:text-lightTextPrimary transition-colors duration-300">
-              Deepak Kumar Sah
+              Deepak Kumar Shah
             </h1>
           </div>
 
